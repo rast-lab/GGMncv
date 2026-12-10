@@ -41,7 +41,7 @@ de-sparsified estimator can be used to compare GGMs.
 ## Installation
 
 You can install the released version (`2.1.2`) of **GGMncv** from
-[CRAN](https://CRAN.R-project.org) with:
+[CRAN](https://CRAN.R-project.org/web/packages/GGMncv/index.html) with:
 
 ``` r
 install.packages("GGMncv")
