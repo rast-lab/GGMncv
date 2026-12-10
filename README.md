@@ -32,7 +32,7 @@ used to compare GGMs.
 ## Installation
 
 You can install the released version (`2.1.2`) of **GGMncv** from
-[CRAN](https://CRAN.R-project.org) with:
+[CRAN](https://CRAN.R-project.org/web/packages/GGMncv/index.html) with:
 
     install.packages("GGMncv")
 
@@ -563,7 +563,7 @@ Williams, Donald R, Mijke Rhemtulla, Anna C Wysocki, and Philippe Rast.
 2019. “On Nonregularized Estimation of Psychological Networks.”
 *Multivariate Behavioral Research* 54 (5): 719–50.
 
-Zhang, Cun-Hui. 2010. “Nearly Unbiased Variable Selection Under Minimax
+Zhang, Cun-Hui. 2010. “Nearly Unbiased Variable Selection under Minimax
 Concave Penalty.” *The Annals of Statistics* 38 (2): 894–942.
 
 Zhang, Rong, Zhao Ren, and Wei Chen. 2018. “SILGGM: An Extensive r
