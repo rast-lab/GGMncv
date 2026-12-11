@@ -31,8 +31,8 @@ used to compare GGMs.
 
 ## Installation
 
-You can install the released version (`2.1.2`) of **GGMncv** from
-[CRAN](https://CRAN.R-project.org/web/packages/GGMncv/index.html) with:
+You can install the released version (`2.1.3`) of **GGMncv** from
+[CRAN](https://CRAN.R-project.org/package=GGMncv) with:
 
     install.packages("GGMncv")
 
