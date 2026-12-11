@@ -12,3 +12,5 @@ inst/doc
 /Meta/
 /config.log
 /config.status
+inst/auto/
+CRAN-SUBMISSION
