@@ -480,7 +480,6 @@ Bühlmann, Peter, Markus Kalisch, and Lukas Meier. 2014.
 “<span class="nocase">High-Dimensional Statistics with a View Toward
 Applications in Biology</span>.” *Annual Review of Statistics and Its
 Application* 1 (1): 255–78.
-<https://doi.org/10.1146/annurev-statistics-022513-115545>.
 
 Bunea, Florentina, Yiyuan She, Hernando Ombao, Assawin Gongvatana, Kate
 Devlin, and Ronald Cohen. 2011. “Penalized Least Squares Regression
